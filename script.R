@@ -2,3 +2,5 @@
 # Basic of git and github
 
 library(mgcv)
+
+dat <- mtcars
